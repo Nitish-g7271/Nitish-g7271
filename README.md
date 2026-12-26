@@ -21,8 +21,8 @@ MBA Finance student (Analytics Minor) at PES University, Bengaluru. I work on va
 - **Customer-Based Corporate Valuation, Revolve Group:** how customer behaviour feeds a DCF revenue forecast (presentation)
 - **Data-Driven Decision Culture and Marketing Performance:** secondary research comparing ten published studies
 - **Sales Tax Reliance and State Revenue Volatility:** US Taxation term paper covering 50 states across three recessions
-- **Carhart Four-Factor Stability in Indian Asset Pricing:** multiple structural break tests, 1993-2025
-- **Integrity Constraints in Transactional Databases:** 441 test runs on MySQL 8.4
+- **[Carhart Four-Factor Stability in Indian Asset Pricing](https://github.com/Nitish-g7271/carhart-momentum-stability):** multiple structural break tests, 1993-2025
+- **[Integrity Constraints in Transactional Databases](https://github.com/Nitish-g7271/dbms-integrity-constraints):** 441 test runs on MySQL 8.4
 - **EnglishHelper Industry and Competition Analysis:** X-Culture five-member team project; I wrote the legal, political and institutional environment section
 
 ## Tools
