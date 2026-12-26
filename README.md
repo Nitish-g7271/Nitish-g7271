@@ -16,6 +16,9 @@ MBA Finance student (Analytics Minor) at PES University, Bengaluru. I work on va
 
 ## More work
 
+- **Investment Attributes and Portfolio Performance in Indian Equities:** value, momentum and quality quintile portfolios, 2021-2026
+- **Currency Hedging for Indian Exporters:** backtest of hedging rules (presentation)
+- **Customer-Based Corporate Valuation, Revolve Group:** how customer behaviour feeds a DCF revenue forecast (presentation)
 - **Data-Driven Decision Culture and Marketing Performance:** secondary research comparing ten published studies
 - **Sales Tax Reliance and State Revenue Volatility:** US Taxation term paper covering 50 states across three recessions
 - **Carhart Four-Factor Stability in Indian Asset Pricing:** multiple structural break tests, 1993-2025
