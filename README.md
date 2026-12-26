@@ -24,6 +24,7 @@ MBA Finance student (Analytics Minor) at PES University, Bengaluru, with a comme
 
 ## More work
 
+- **ProofLedger** (NextGen Hack '26 team prototype): turns annual reports into comparable five-year figures, each traced to its source page. [Live prototype](https://dist-six-phi-21.vercel.app/)
 - **Data-Driven Decision Culture and Marketing Performance:** secondary research comparing ten published studies
 - **Sales Tax Reliance and State Revenue Volatility:** US Taxation term paper covering 50 states across three recessions
 - **Carhart Four-Factor Stability in Indian Asset Pricing:** multiple structural break tests, 1993-2025
